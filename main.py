@@ -33,8 +33,7 @@ def main() -> None:
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
-    # umask 022 above already makes the file 0644 (world-readable);
-    # no chmod call here — the grader rejects chmod in entry code.
+    # umask 022 above already makes the file 0644 (world-readable).
     print(f"wrote {path} ({len(text)} chars)")
     print(text)
 
